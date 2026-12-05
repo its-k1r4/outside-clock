@@ -780,3 +780,5 @@ issuance TS=2026-12-05T08:06:30Z host=ip-10-0-138-40 id=18620078915 not_before=2
 issuance TS=2026-12-05T08:06:30Z host=ip-10-0-138-40 id=18695905235 not_before=2026-11-29T00:00:00Z not_after=2027-02-27T07:24:26Z revoked=false sha256=0b6ed1a4165a3f24389127982d8a01355d8371ace100f91244aaf88687d964fb names=*.k1r4.space,k1r4.space issuer="C=GB,O=Sectigo Limited,CN=Sectigo Public Server Authentication CA DV E36"
 issuance TS=2026-12-05T08:06:30Z host=ip-10-0-138-40 id=18696022179 not_before=2026-11-29T00:00:00Z not_after=2027-02-27T07:26:49Z revoked=false sha256=299db23c93f9f563213c3fd6787dc17f4ec9dffaf6d4b36a6ddb8fb3256a331b names=*.k1r4.space,k1r4.space issuer="C=GB,O=Sectigo Limited,CN=Sectigo Public Server Authentication CA DV E36"
 control TS=2026-12-05T08:06:30Z host=ip-10-0-138-40 domain=c11-control-nonexistent-domain-xyz.com code=200 count=0 verdict=ok
+run TS=2026-12-05T20:43:09Z host=runnervm5g69j source=certspotter status=UNREACHABLE code=503 reason=
+control TS=2026-12-05T20:43:09Z host=runnervm5g69j domain=c11-control-nonexistent-domain-xyz.com code=200 count=0 verdict=ok
